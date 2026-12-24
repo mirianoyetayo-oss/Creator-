@@ -1,0 +1,3 @@
+# Files the planner makes each time it runs. Git ignores them.
+schedule.md
+__pycache__/
